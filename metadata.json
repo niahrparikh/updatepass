@@ -1,0 +1,6 @@
+{
+  "name": "DC Pass Viewer",
+  "description": "AI-powered DC Pass management portal. Upload passes to extract details using Gemini 3 Flash and verify authenticity via digital scanning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
